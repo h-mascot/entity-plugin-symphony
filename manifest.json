@@ -1,0 +1,10 @@
+{
+  "name": "entity-plugin-symphony",
+  "version": "1.0.0",
+  "description": "Symphony tracker adapter for Entity swarm provider",
+  "entityVersion": ">=1.0.0",
+  "entry": "entity.ex",
+  "setupScript": "setup.sh",
+  "provider": "symphony",
+  "category": "orchestration"
+}
